@@ -1,0 +1,67 @@
+.broken-effect-container {
+  padding: 20px;
+  border: 2px solid #ff9800;
+  border-radius: 8px;
+  margin: 10px;
+  background-color: #fff8e1;
+}
+
+.broken-effect-container h2 {
+  color: #ff9800;
+  margin-bottom: 15px;
+}
+
+.broken-effect-container ul {
+  margin: 10px 0 20px 20px;
+}
+
+.broken-effect-container li {
+  margin: 5px 0;
+  color: #4caf50;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.controls input {
+  padding: 5px 10px;
+  width: 60px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.controls button {
+  padding: 8px 16px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.controls button:hover {
+  background-color: #f57c00;
+}
+
+.user-details {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid #ff9800;
+}
+
+.user-details h3 {
+  color: #ff9800;
+  margin-bottom: 10px;
+}
+
+.user-details p {
+  margin: 5px 0;
+}
